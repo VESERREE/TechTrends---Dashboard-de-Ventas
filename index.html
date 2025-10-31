@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechTrends - Dashboard de Ventas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="brand">TechTrends</h1>
+      <p class="subtitle">Dashboard de análisis de ventas</p>
+    </header>
+
+    <main class="container">
+      <!-- Barra de filtros -->
+      <section class="filter-row">
+        <div class="filter-group file-upload">
+          <label for="upload-csv">Cargar CSV</label>
+          <input type="file" id="upload-csv" accept=".csv">
+        </div>
+        <div class="filter-group">
+          <label>Desde</label>
+          <input type="date" id="filter-from">
+        </div>
+        <div class="filter-group">
+          <label>Hasta</label>
+          <input type="date" id="filter-to">
+        </div>
+        <div class="filter-group">
+          <label>Categoría</label>
+          <select id="filter-category">
+            <option value="">(Todas)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>País</label>
+          <select id="filter-country">
+            <option value="">(Todos)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Método Pago</label>
+          <select id="filter-payment">
+            <option value="">(Todos)</option>
+          </select>
+        </div>
+        <div class="filter-group search-group">
+          <label>Producto</label>
+          <input type="search" id="filter-product" placeholder="Buscar producto...">
+        </div>
+        <div class="filter-actions">
+          <button id="btn-apply" class="btn primary">Aplicar</button>
+          <button id="btn-reset" class="btn">Reset</button>
+        </div>
+      </section>
+
+      <!-- KPIs -->
+      <section class="kpi-row">
+        <div class="kpi-card">
+          <h3>Total Ventas</h3>
+          <p id="kpi-total-ventas" class="kpi-value">€0</p>
+        </div>
+        <div class="kpi-card">
+          <h3>Productos Vendidos</h3>
+          <p id="kpi-cantidad" class="kpi-value">0</p>
+        </div>
+        <div class="kpi-card">
+          <h3>Compra Promedio</h3>
+          <p id="kpi-ticket" class="kpi-value">€0</p>
+        </div>
+      </section>
+
+      <!-- Grid de gráficos -->
+      <section class="grid">
+        <div class="card chart-card">
+          <h4>Ventas totales por mes</h4>
+          <canvas id="chart-sales-months"></canvas>
+        </div>
+
+        <div class="card chart-card">
+          <h4>Top 5 productos por ingresos</h4>
+          <canvas id="chart-top-products"></canvas>
+        </div>
+
+        <div class="card chart-card">
+          <h4>Métodos de pago más usados</h4>
+          <canvas id="chart-payment-methods"></canvas>
+        </div>
+
+        <div class="card chart-card">
+          <h4>Ventas por país</h4>
+          <canvas id="chart-sales-country"></canvas>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>Ingenieria de Software - Víctor Salazar Cofré</small>
+      </footer>
+    </main>
+
+    <script src="charts.js" defer></script>
+  </body>
+</html>

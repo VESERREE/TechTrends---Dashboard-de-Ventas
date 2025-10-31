@@ -1,0 +1,31 @@
+ID_Transaccion,Fecha,ID_Producto,Nombre_Producto,Categoria,Cantidad,Precio_Unitario,Total_Venta,Pais,Metodo_Pago
+T0001,2025-01-03,P001,Smartphone X1,Telefonía,1,599.00,599.00,España,Credit Card
+T0002,2025-01-07,P002,Laptop Pro 14,Ordenadores,1,1299.00,1299.00,Alemania,PayPal
+T0003,2025-01-15,P003,Wireless Headphones Z,Audio,2,89.50,179.00,España,Paypal
+T0004,2025-02-02,P004,Smartwatch A2,Wearables,1,199.00,199.00,México,Credit Card
+T0005,2025-02-10,P005,Bluetooth Speaker B,Audio,3,49.00,147.00,Brasil,Paypal
+T0006,2025-02-18,P006,Gaming Mouse G5,Periféricos,2,59.90,119.80,España,Apple Pay
+T0007,2025-03-01,P001,Smartphone X1,Telefonía,1,599.00,599.00,Estados Unidos,Credit Card
+T0008,2025-03-04,P007,4K Monitor M27,Monitores,1,349.00,349.00,México,PayPal
+T0009,2025-03-12,P008,SSD 1TB,Almacenamiento,2,119.00,238.00,España,MercadoPago
+T0010,2025-03-22,P009,Router AX200,Redes,1,129.00,129.00,Brasil,Credit Card
+T0011,2025-04-02,P010,Drone Mini,Drones,1,449.00,449.00,España,Paypal
+T0012,2025-04-05,P002,Laptop Pro 14,Ordenadores,1,1299.00,1299.00,España,Credit Card
+T0013,2025-04-11,P003,Wireless Headphones Z,Audio,1,89.50,89.50,México,Paypal
+T0014,2025-04-21,P006,Gaming Mouse G5,Periféricos,1,59.90,59.90,España,Credit Card
+T0015,2025-05-02,P005,Bluetooth Speaker B,Audio,2,49.00,98.00,Estados Unidos,PayPal
+T0016,2025-05-08,P001,Smartphone X1,Telefonía,1,599.00,599.00,Brasil,Credit Card
+T0017,2025-05-18,P008,SSD 1TB,Almacenamiento,3,119.00,357.00,Alemania,MercadoPago
+T0018,2025-05-28,P004,Smartwatch A2,Wearables,2,199.00,398.00,España,Paypal
+T0019,2025-06-03,P009,Router AX200,Redes,2,129.00,258.00,México,Credit Card
+T0020,2025-06-10,P010,Drone Mini,Drones,1,449.00,449.00,Estados Unidos,PayPal
+T0021,2025-06-22,P002,Laptop Pro 14,Ordenadores,1,1299.00,1299.00,España,PayPal
+T0022,2025-06-25,P007,4K Monitor M27,Monitores,2,349.00,698.00,España,MercadoPago
+T0023,2025-06-28,P003,Wireless Headphones Z,Audio,3,89.50,268.50,Brasil,Apple Pay
+T0024,2025-06-29,P005,Bluetooth Speaker B,Audio,1,49.00,49.00,México,Credit Card
+T0025,2025-04-15,P008,SSD 1TB,Almacenamiento,1,119.00,119.00,España,PayPal
+T0026,2025-02-25,P009,Router AX200,Redes,1,129.00,129.00,España,Paypal
+T0027,2025-03-30,P004,Smartwatch A2,Wearables,1,199.00,199.00,Alemania,Credit Card
+T0028,2025-05-11,P006,Gaming Mouse G5,Periféricos,2,59.90,119.80,Estados Unidos,Paypal
+T0029,2025-01-28,P010,Drone Mini,Drones,1,449.00,449.00,España,Credit Card
+T0030,2025-06-15,P001,Smartphone X1,Telefonía,2,599.00,1198.00,México,PayPal
